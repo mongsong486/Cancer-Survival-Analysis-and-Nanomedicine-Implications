@@ -55,5 +55,5 @@ Data analysis and visualization completed.
 **Erica (Dongeun) Seo**
 - University of California, San Diego (UC San Diego)
 - B.S. in Nanoengineering
-- Minor in Data Science, Mathematics
+- Minors in Data Science, Mathematics
 - Interests: Nanomedicine, computational engineering, data science. 
